@@ -1,0 +1,55 @@
+---
+title: Week 10 – Review
+weekNumber: 10
+days:
+  - date: 2026-11-30
+    events:
+      - name: LEC 25
+        type: lecture
+        title: Residuals and Inference
+        url:
+        html:
+        podcast:
+        readings:
+          - name: CIT 15.5-16.3
+            url: https://inferentialthinking.com/chapters/15/5/Visual_Diagnostics.html
+        keywords: residuals, residual plots, patterns, datasaurus dozen, prediction intervals
+      - name: DISC 10
+        type: disc
+        title: Regression
+        url:
+  - date: 2026-12-1
+    events:
+      - name: LAB 7
+        type: lab
+        title: Regression
+        url:
+  - date: 2026-12-2
+    events:
+      - name: REV
+        type: lecture
+        title: Review
+  - date: 2026-12-3
+    events:
+      - name: PROJ
+        type: proj
+        title: Final Project
+        url:
+  - date: 2026-12-4
+    events:
+      - name: REV
+        type: lecture
+        title: Review, Conclusion
+      - name: XTRA
+        type: quiz
+        title: Knowledge Assessment for Research Study (+1% Extra Credit)
+  - date: 2026-12-5
+    events:
+      - name: EXAM
+        type: exam
+        title: <b>Final Exam</b>
+      - name: SUR
+        type: survey
+        title: SETs and End-of-Quarter Survey (due 8AM)
+        url:
+---
