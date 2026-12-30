@@ -33,6 +33,7 @@ nav_order: 2
 [wlh]: {{site.urls.wlh}}
 [center]: {{site.urls.center}}
 [ridgewalk]: {{site.urls.ridgewalk}}
+[catalyst]: {{site.urls.catalyst}}
 
 
 ## 🧐 About
@@ -64,12 +65,9 @@ The contents of this course come from UC Berkeley's Data 8 course, created by An
 
 ### Lecture
 
-There are four lecture sections:
+This quarter there is just one lecture section:
 
-- Lecture 001-000: MWF 10-10:50AM in [WLH 2005][wlh].
-- Lecture 002-000: MWF 9-9:50AM in [HSS 1330][hss].
-- Lecture 003-000: MWF 11-11:50AM in [WLH 2005][wlh].
-- Lecture 004-000: MWF 10-10:50AM in [HSS 1330][hss].
+- Lecture 001-000: MWF 9-9:50AM in [WLH 2001][wlh].
 
 Lecture is meant to introduce you to the main concepts of the course. In-person attendance is never required, but is strongly encouraged when possible, as you’ll get the opportunity to ask questions, answer ungraded concept-check polls, and participate in discussion. Attending lecture regularly is the best way to learn the material and succeed in the course.
 
@@ -79,14 +77,22 @@ You can attend any lecture section, but if space fills up, priority will be give
 
 ### Discussion Sections
 
-There are four discussion sections:
+There is one discussion section:
 
-- Discussion 001-001: Monday 2-2:50PM in [WLH 2005][wlh].
-- Discussion 002-001: Monday 2-2:50PM in [Center 216][center].
-- Discussion 003-001: Tuesday 5-5:50PM in [RWAC 0121][ridgewalk].
-- Discussion 004-001: Monday 4-4:50PM in [Center 216][center].
+- Discussion 001-001: Wednesday 1-1:50PM in [Catalyst 0125][catalyst].
 
-Discussions will start in Week 1 on Monday, September 28th. The first discussion includes some useful instruction and tips for using Jupyter notebooks and Datahub, the programming tools we'll be using in this course. It should be helpful to get you set up and comfortable with the technology you'll be using all quarter.
+The Discussion section time will be used for four short 20 minute quizzes during the quarter (see dates below). On weeks during which there is no quiz, you do not need to come to the Discussion section.
+
+
+### Laboratory Sections
+
+There are three laboratory sections:
+
+- Laboratory 001-001: Friday 11-11:50AM in [Center 214][center].
+- Laboratory 001-002: Friday 12-12:50PM in [Center 214][center].
+- Laboratory 001-003: Friday 1-1:50PM in [Center 214][center].
+
+Laboratory sections will start in Week 1 on Friday, January 8th. The first laboratory section includes some useful instruction and tips for using Jupyter notebooks and Datahub, the programming tools we'll be using in this course. It should be helpful to get you set up and comfortable with the technology you'll be using all quarter.
 
 Subsequent discussion sections will be focused on quiz and exam preparation. Working in groups with 2 to 4 members, students will solve problems from past DSC 10 quizzes and exams and be able to get help from course staff. Attending discussion and working through practice problems gives you direct experience with the types of questions you will see on quizzes and exams, which are typically the hardest parts of the course.
 
@@ -100,23 +106,6 @@ Discussion attendance counts towards your participation grade. In order to get c
 
 You must work in a group of size 2-4, and only one member of your group should submit the work, indicating the names of all group members when prompted. We will not grade you on the correctness of your answers; you will get full credit if you attempted the problems and showed your work.
 
-### Laboratory Sections
-
-There are six laboratory sections:
-
-- Laboratory 001-001: Friday 3-3:50PM in [Center 222][center].
-- Laboratory 002-001: Friday 6-6:50PM in [Center 214][center].
-- Laboratory 003-001: Friday 4-4:50PM in [Center 222][center].
-- Laboratory 004-001: Friday 8-8:50PM in [Center 214][center].
-- Laboratory 001-002: Friday 5-5:50PM in [Center 214][center].
-- Laboratory 003-002: Friday 7-7:50PM in [Center 214][center].
-
-We will use the laboratory sections for a variety of different things:
-- On four days, we will have short 20-minute quizzes. 
-- On four other days, you will meet with your "pod" for 50 minutes. Pods will be groups of 20 to 30 students, led by a course tutor. Pods are meant to give you the experience of being in a "microclass" within a much larger course, and to provide you with mentorship from a tutor. Pod meetings will be purely social and are designed to help you make connections with classmates and your mentor, not to work on any specific course-related material. We hope that pods will help you find a community of study buddies and friends!
-- Once at the beginning of the quarter, and once at the end of the quarter, we will use the laboratory section to administer pre- and post-course knowledge assessments. These will be used for [research](../ai_tutor) and will not count for your grade.
-
-You must attend the laboratory section in which you are officially enrolled.  If you have a conflict, you must resolve the conflict in order to take the course this quarter.
 
 ### Office Hours
 
@@ -155,11 +144,11 @@ Your primary motivation when interacting with course staff should be
 
 ## 🚦 Getting Started
 
-Make sure to complete the four items listed below by **Tuesday, September 29th at
+Make sure to complete the four items listed below by **Wednesday, January 6th at
 11:59PM**. If you join the course late, these items are due at 11:59PM the day
 after you join the class.
 
-1. Join [Campuswire][campuswirejoin] (join code: 4942).
+1. Join [Campuswire][campuswirejoin] (join code: 6440).
 2. Check if you can access [Gradescope][gradescope]. If not, make a private post on Campuswire with your name, Triton Student Number, and email address, so that we can add you and you can submit assignments.
 3. Read the syllabus and course website and complete the [Syllabus Check][syllabuscheck].
 4. Fill out the [Welcome Survey][welcome].
@@ -177,7 +166,7 @@ additional platforms that you'll need to access:
 
 - **Campuswire:** We'll be using Campuswire as our course message and
   discussion board. More details are in the [Communication](#-communication)
-  section below. If you didn't already get an invitation, [join here][campuswirejoin] (join code: 4942).
+  section below. If you didn't already get an invitation, [join here][campuswirejoin] (join code: 6440).
 
 - **Gradescope:** You'll submit all assignments and exams to
   [Gradescope][gradescope]. This is where all of your grades will live as well.
@@ -220,7 +209,7 @@ We'll release solutions to the Pretest after the due date, and you are highly en
 
 ## 💬 Communication
 
-This quarter, we’ll be using [Campuswire][campuswirejoin] (join code: 4942) as our course message board.
+This quarter, we’ll be using [Campuswire][campuswirejoin] (join code: 6440) as our course message board.
 
 If you have a question about anything to do with the course — if you’re stuck
 on a problem, want clarification on the logistics, or just have a general
@@ -427,8 +416,8 @@ Exams and quizzes are designed to test your understanding of course material, th
 
 This class has one Midterm Exam and one Final Exam:
 
-- Midterm Exam: Monday, October 26th, **during your enrolled lecture slot**.
-- Final Exam: Saturday, December 5th from 3PM to 6PM.
+- Midterm Exam: Monday, February 8th, **during lecture**.
+- Final Exam: Wednesday, March 17th from 8AM to 11AM.
 
 Exams are cumulative, though the Final Exam will emphasize material after the Midterm Exam. Both exams will be held **in-person and on-paper**. You'll be allowed to use one 8.5 by 11 inch page of double-sided handwritten notes, but no calculators, computers, or other resources.
 
@@ -440,10 +429,10 @@ Quizzes are designed to help you get more practice solving problems on-paper wit
 
 There are four quizzes throughout the quarter, administered during your [assigned quiz session](#-quiz-sessions) on the following dates:
 
-- Quiz 1: Friday, October 9th
-- Quiz 2: Friday, October 16th
-- Quiz 3: Friday, November 6th
-- Quiz 4: Friday, November 20th
+- Quiz 1: Wednesday, January 20th (Week 3)
+- Quiz 2: Wednesday, February 3rd (Week 5)
+- Quiz 3: Wednesday, February 24th (Week 8)
+- Quiz 4: Wednesday, March 3rd (Week 9)
 
 We will count only your three highest quiz scores towards your grade. In other words, we will drop your lowest quiz score.
 
@@ -461,8 +450,8 @@ schedule. Please refer to the [homepage of this website](..) for the most up-to-
 
 | | **Monday** | **Tuesday** | **Wednesday** | **Thursday** | **Friday** |
 | **morning** | Lecture | | Lecture | | Lecture |
-| **afternoon** | Discussion | Discussion | | | <b style="color:#B30011">Quiz</b> |
-| **evening** | | <b style="color:#B30011">Lab due</b>  | |<b style="color:#B30011">Homework due</b>| |
+| **afternoon** | | | <b style="color:#B30011">Quiz</b> | | Laboratory |
+| **evening** | | <b style="color:#B30011">Homework due</b> | | | <b style="color:#B30011">Lab due</b> |
 
 ---
 
@@ -470,15 +459,15 @@ schedule. Please refer to the [homepage of this website](..) for the most up-to-
 
 Actively participating in the course is highly beneficial to your learning. Engaging with the course material, the course staff, and your peers will set you up for success in this course and in other data science courses you may take in the future. A portion of your grade will be allocated towards participation, though you have the option to replace your participation score with your Final Exam score if you do better.
 
-There will be 17 participation points available:
+There will be 13 participation points available:
 
 - 1 point for the Pretest, graded for honest effort.
-- 1 point for passing the Syllabus Check at 80% or higher.
+- 1 point for passing Syllabus Check I at 100%.
+- 1 point for passing Syllabus Check II at 100%.
 - 1 point for completing SETs (Student Evaluations of Teaching) and an internal End-Of-Quarter Survey. 
-- 1 point for each discussion section attendance and submission of groupwork (10 points total).
-- 1 point for attending each pod meeting (4 points total).
+- 1 point for each laboratory section attendance and submission of groupwork (9 points total).
 
-**Score 12 points or higher for full participation credit.** If you earn fewer than 12 points, your participation grade will be the number of points earned out of 12. There is no extra credit for earning more than 12 points.
+**Score 10 points or higher for full participation credit.** If you earn fewer than 10 points, your participation grade will be the number of points earned out of 10. There is no extra credit for earning more than 10 points.
 
 ---
 
