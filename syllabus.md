@@ -47,7 +47,7 @@ to real datasets from a variety of different disciplines.
 
 Prerequisites: None. This course is an introduction to data science with no
 prior background assumed beyond high school algebra. Make sure you are
-well-prepared by taking [this pretest][pretest].
+well-prepared by taking [this pretest][pretest]{:target="_blank"}.
 
 If you are not planning on
 entering the DSC major/minor and have already taken a programming class and a
@@ -261,7 +261,7 @@ To submit a lab, follow the instructions in the assignment to upload your
 notebook to Gradescope, which will run automated tests and assign your score.
 You should verify that all of your test cases pass on Gradescope **before the
 deadline**. Lab assignments will usually be due on Fridays at 11:59PM,
-though you should refer to the [homepage of this website](..){:target="_blank"} for the most up-to-date schedule.
+though you should refer to the [homepage of this website](..) for the most up-to-date schedule.
 Note that the due date of a lab will often correspond to the day of the last lecture that is covered
 on it. We will
 release lab assignments roughly a week before they're due. **Your lowest lab score
@@ -300,7 +300,7 @@ hidden correctness tests that determine your score.
 
 To submit a homework, follow the instructions in the assignment to upload your
 notebook to Gradescope. Homeworks will usually be due on Tuesdays at
-11:59PM, though you should refer to the [homepage of this website](..){:target="_blank"} for the most up-to-date schedule.
+11:59PM, though you should refer to the [homepage of this website](..) for the most up-to-date schedule.
 We will release homework assignments roughly a week before they're
 due. **Your lowest homework score
 is dropped from your grade calculation at the end of the quarter.**
