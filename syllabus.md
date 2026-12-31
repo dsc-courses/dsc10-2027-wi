@@ -83,6 +83,8 @@ There is one discussion section:
 
 The Discussion section time will be used for four short 20 minute quizzes during the quarter (see dates below). On weeks during which there is no quiz, you do not need to come to the Discussion section.
 
+The only exception is in Week 1 (Wednesday January 6th), in which the TAs will provide some useful instruction and tips for using Jupyter notebooks and Datahub, the programming tools we'll be using in this course. It should be helpful to get you set up and comfortable with the technology you'll be using all quarter.
+
 
 ### Laboratory Sections
 
@@ -92,9 +94,9 @@ There are three laboratory sections:
 - Laboratory 001-002: Friday 12-12:50PM in [Center 214][center].
 - Laboratory 001-003: Friday 1-1:50PM in [Center 214][center].
 
-Laboratory sections will start in Week 1 on Friday, January 8th. The first laboratory section includes some useful instruction and tips for using Jupyter notebooks and Datahub, the programming tools we'll be using in this course. It should be helpful to get you set up and comfortable with the technology you'll be using all quarter.
+Laboratory sections will start in Week 2 on Friday, January 15th.
 
-Subsequent discussion sections will be focused on quiz and exam preparation. Working in groups with 2 to 4 members, students will solve problems from past DSC 10 quizzes and exams and be able to get help from course staff. Attending discussion and working through practice problems gives you direct experience with the types of questions you will see on quizzes and exams, which are typically the hardest parts of the course.
+They will be focused on quiz and exam preparation. Working in groups with 2 to 4 members, students will solve problems from past DSC 10 quizzes and exams and be able to get help from course staff. Attending discussion and working through practice problems gives you direct experience with the types of questions you will see on quizzes and exams, which are typically the hardest parts of the course.
 
 **Discussion sections will not be podcasted.** The purpose of discussion is to give you hands-on problem-solving experience, so you really need to attend and participate to reap the benefits.
 
@@ -189,7 +191,9 @@ them, too (though they're all linked at the top of this website).
 
 To demonstrate that you have read and understood the policies on the syllabus and course website, you'll be asked to complete a [Syllabus Check][syllabuscheck], which is a short quiz about the information contained on the syllabus and course website.
 
-You must complete the Syllabus Check before the deadline with a score of **80% or higher to earn credit**. You can only take this quiz once, so make sure to read the course website thoroughly before beginning.
+You must complete the Syllabus Check before the deadline with a score of **100% to earn credit**. However, you may take edit your answers after receiving your score.
+
+To help reinforce policies that we need you to know and frequently get questions on later in the quarter, there will also be a second Syllabus Check, around Week 3. 
 
 If you have questions about any course-related policies in the future, always refer to the syllabus and course website first!
 
@@ -256,8 +260,10 @@ assignment such that all the tests pass, you'll get a perfect score!
 To submit a lab, follow the instructions in the assignment to upload your
 notebook to Gradescope, which will run automated tests and assign your score.
 You should verify that all of your test cases pass on Gradescope **before the
-deadline**. Lab assignments will usually be due on Tuesdays at 11:59PM,
-though you should refer to the [homepage of this website](..) for the most up-to-date schedule. We will
+deadline**. Lab assignments will usually be due on Fridays at 11:59PM,
+though you should refer to the [homepage of this website](..) for the most up-to-date schedule.
+Note that the due date of a lab will often correspond to the day of the last lecture that is covered
+on it. We will
 release lab assignments roughly a week before they're due. **Your lowest lab score
 is dropped from your grade calculation at the end of the quarter.**
 
@@ -266,7 +272,7 @@ discuss high-level approaches with others. See the [Academic Integrity Policies]
 for more details.
 
 {: .warning }
-**Despite having similar names, lab assignments are not related in any way to the Friday laboratory sections which will be used for quizzes and pod meetings.**
+**Despite having similar names, lab assignments are not related in any way to the Friday laboratory sections which will be used for practice problem sessions.**
 
 ### Homework Assignments
 
@@ -293,7 +299,7 @@ submission, this only means that you've passed the formatting tests, not the
 hidden correctness tests that determine your score.
 
 To submit a homework, follow the instructions in the assignment to upload your
-notebook to Gradescope. Homeworks will usually be due on Thursdays at
+notebook to Gradescope. Homeworks will usually be due on Tuesdays at
 11:59PM, though you should refer to the [homepage of this website](..) for the most up-to-date schedule.
 We will release homework assignments roughly a week before they're
 due. **Your lowest homework score
@@ -477,7 +483,7 @@ The table below shows how your mastery of class material will be assessed and
 how grades will be computed:
 
 | **Component** | **Weight** | **Notes** |
-| Participation | 10% | can be replaced with Final Exam score if higher|
+| Participation | 10% | |
 | Lab Assignments | 10% | drop lowest score |
 | Homework Assignments | 20% | drop lowest score |
 | Quizzes | 10% | drop lowest score|
@@ -502,8 +508,8 @@ We will use a standard scale for assigning letter grades:
 | **Letter Grade** | A | A- | B+ | B | B- | C+ | C | C- | D | F |
 | **Percentage** | 93+ | 90+ | 87+ | 83+ | 80+ | 77+ | 73+ | 70+ | 60+ | below 60 |
 
-A+ grades are given at the instructor's discretion. If you are taking the
-course P/NP, you will receive a grade of P if you meet the criteria for a C-
+A+ grades are given to a small percentage of the top students at the instructor's discretion. 
+If you are taking the course P/NP, you will receive a grade of P if you meet the criteria for a C-
 grade, otherwise you will receive a grade of NP.
 
 Grades may be curved depending on overall averages. In recent quarters, there has been a small curve.
