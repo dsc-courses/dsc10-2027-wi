@@ -73,13 +73,13 @@ Lecture is meant to introduce you to the main concepts of the course. In-person 
 
 You can attend any lecture section, but if space fills up, priority will be given to students officially enrolled in that section. For the Midterm Exam, you must attend the lecture section in which you are officially enrolled.
 
-**Lectures will be podcasted** (UCSD's term for "recorded"). Podcast recordings will be available online at [podcast.ucsd.edu][podcasts] within a few hours.
+**Lectures will be podcasted** (UCSD's term for "recorded"). Podcast recordings will be available online at [podcast.ucsd.edu][podcasts]{:target="_blank"} within a few hours.
 
 ### Discussion Sections
 
 There is one discussion section:
 
-- Discussion 001-001: Wednesday 1-1:50PM in [Catalyst 0125][catalyst].
+- Discussion 001-001: Wednesday 1-1:50PM in [Catalyst 0125][catalyst]{:target="_blank"}.
 
 The Discussion section time will be used for four short 20 minute quizzes during the quarter (see dates below). On weeks during which there is no quiz, you do not need to come to the Discussion section.
 
@@ -90,9 +90,9 @@ The only exception is in Week 1 (Wednesday January 6th), in which the TAs will p
 
 There are three laboratory sections:
 
-- Laboratory 001-001: Friday 11-11:50AM in [Center 214][center].
-- Laboratory 001-002: Friday 12-12:50PM in [Center 214][center].
-- Laboratory 001-003: Friday 1-1:50PM in [Center 214][center].
+- Laboratory 001-001: Friday 11-11:50AM in [Center 214][center]{:target="_blank"}.
+- Laboratory 001-002: Friday 12-12:50PM in [Center 214][center]{:target="_blank"}.
+- Laboratory 001-003: Friday 1-1:50PM in [Center 214][center]{:target="_blank"}.
 
 Laboratory sections will start in Week 2 on Friday, January 15th.
 
@@ -113,7 +113,7 @@ You must work in a group of size 2-4, and only one member of your group should s
 
 In order to provide you with help on assignments and concepts, the course staff
 will hold several office hours throughout the week, all of which will be held in-person. See the
-[Calendar](../calendar) tab of the course website for the most up-to-date schedule and instructions.
+[Calendar](../calendar){:target="_blank"} tab of the course website for the most up-to-date schedule and instructions.
 
 {: .note }
 **We use the term "office hours" but really, office hours are held in a common room where you can come to work on assignments, meet your classmates, and get help from course staff. We don't bite and we would love to see you in office hours!**
@@ -150,34 +150,34 @@ Make sure to complete the four items listed below by **Wednesday, January 6th at
 11:59PM**. If you join the course late, these items are due at 11:59PM the day
 after you join the class.
 
-1. Join [Campuswire][campuswirejoin] (join code: 6440).
-2. Check if you can access [Gradescope][gradescope]. If not, make a private post on Campuswire with your name, Triton Student Number, and email address, so that we can add you and you can submit assignments.
-3. Read the syllabus and course website and complete the [Syllabus Check][syllabuscheck].
-4. Fill out the [Welcome Survey][welcome].
+1. Join [Campuswire][campuswirejoin]{:target="_blank"} (join code: 6440).
+2. Check if you can access [Gradescope][gradescope]{:target="_blank"}. If not, make a private post on Campuswire with your name, Triton Student Number, and email address, so that we can add you and you can submit assignments.
+3. Read the syllabus and course website and complete the [Syllabus Check][syllabuscheck]{:target="_blank"}.
+4. Fill out the [Welcome Survey][welcome]{:target="_blank"}.
 
-After that, start working on the [Pretest](https://practice.dsc10.com/pretest/). You will need to submit your written solutions to [Gradescope][gradescope] alongside your first assignment, Lab 0.
+After that, start working on the [Pretest](https://practice.dsc10.com/pretest/){:target="_blank"}. You will need to submit your written solutions to [Gradescope][gradescope]{:target="_blank"} alongside your first assignment, Lab 0.
 
 ### Technology
 
 First and foremost, you will need access to a computer (or tablet with a
 keyboard) and a stable internet connection to participate in this course. UCSD
-has a [Laptop Lending Program](https://basicneeds.ucsd.edu/financial-security/laptop-lending-program.html) which may be helpful, but you should also contact
+has a [Laptop Lending Program](https://basicneeds.ucsd.edu/financial-security/laptop-lending-program.html){:target="_blank"} which may be helpful, but you should also contact
 us if you have any concerns about access to technology. Most students bring a computer to lecture, and a computer or tablet will be necessary for discussion sections.
 All course content will be linked from this website, but there are a few
 additional platforms that you'll need to access:
 
 - **Campuswire:** We'll be using Campuswire as our course message and
-  discussion board. More details are in the [Communication](#-communication)
-  section below. If you didn't already get an invitation, [join here][campuswirejoin] (join code: 6440).
+  discussion board. More details are in the [Communication](#-communication){:target="_blank"}
+  section below. If you didn't already get an invitation, [join here][campuswirejoin]{:target="_blank"} (join code: 6440).
 
 - **Gradescope:** You'll submit all assignments and exams to
-  [Gradescope][gradescope]. This is where all of your grades will live as well.
+  [Gradescope][gradescope]{:target="_blank"}. This is where all of your grades will live as well.
   You will be automatically added to Gradescope about 24 hours after enrolling
   in the course. If you need to submit assignments before then, please make a private post on Campuswire with your name, Triton Student Number,
   and email address.
 
 - **DataHub:** Assignments in this course will involve programming in Python.
-  DataHub ([datahub.ucsd.edu](https://datahub.ucsd.edu)) is UCSD's online data
+  DataHub ([datahub.ucsd.edu](https://datahub.ucsd.edu){:target="_blank"}) is UCSD's online data
   science and machine learning platform, where you will work on assignments. We
   will show you how to use it in class.
 
@@ -189,7 +189,7 @@ them, too (though they're all linked at the top of this website).
 
 ### Syllabus Check
 
-To demonstrate that you have read and understood the policies on the syllabus and course website, you'll be asked to complete a [Syllabus Check][syllabuscheck], which is a short quiz about the information contained on the syllabus and course website.
+To demonstrate that you have read and understood the policies on the syllabus and course website, you'll be asked to complete a [Syllabus Check][syllabuscheck]{:target="_blank"}, which is a short quiz about the information contained on the syllabus and course website.
 
 You must complete the Syllabus Check before the deadline with a score of **100% to earn credit**. However, you may take edit your answers after receiving your score.
 
@@ -199,11 +199,11 @@ If you have questions about any course-related policies in the future, always re
 
 ### Welcome Survey
 
-Please fill out this short [Welcome Survey][welcome] at the start of the quarter. This is required of all students.
+Please fill out this short [Welcome Survey][welcome]{:target="_blank"} at the start of the quarter. This is required of all students.
 
 ### Pretest
 
-DSC 10’s only prerequisite is high school algebra. In order to gauge your preparedness for the type of math you’ll see in this class, you should work through the practice problems on this [Pretest][pretest]. This Pretest will help you identify any gaps in your background knowledge and it will teach you some useful test-taking skills.
+DSC 10’s only prerequisite is high school algebra. In order to gauge your preparedness for the type of math you’ll see in this class, you should work through the practice problems on this [Pretest][pretest]{:target="_blank"}. This Pretest will help you identify any gaps in your background knowledge and it will teach you some useful test-taking skills.
 
 The Pretest will be graded based on honest effort, not on the correctness of your responses. You will earn some participation credit for working on the Pretest and submitting your written solutions to Gradescope by the deadline.
 
@@ -213,7 +213,7 @@ We'll release solutions to the Pretest after the due date, and you are highly en
 
 ## 💬 Communication
 
-This quarter, we’ll be using [Campuswire][campuswirejoin] (join code: 6440) as our course message board.
+This quarter, we’ll be using [Campuswire][campuswirejoin]{:target="_blank"} (join code: 6440) as our course message board.
 
 If you have a question about anything to do with the course — if you’re stuck
 on a problem, want clarification on the logistics, or just have a general
@@ -238,8 +238,8 @@ communication in one place. In particular, don't send course staff questions abo
 Our readings will come from two free online sources.
 
 - [Computational and Inferential Thinking
-  ("CIT")](https://inferentialthinking.com) is the main textbook for the course, written to support UC Berkeley's version of this course, from which DSC 10 was adapted. This book uses some different Python commands (it does not use the `babypandas` module), but the underlying concepts are the same.
-- [Notes on (Baby)Pandas ("BPD")](https://notes.dsc10.com) are a set of notes
+  ("CIT")](https://inferentialthinking.com){:target="_blank"} is the main textbook for the course, written to support UC Berkeley's version of this course, from which DSC 10 was adapted. This book uses some different Python commands (it does not use the `babypandas` module), but the underlying concepts are the same.
+- [Notes on (Baby)Pandas ("BPD")](https://notes.dsc10.com){:target="_blank"} are a set of notes
   about the `babypandas` module, written specifically for DSC 10 students.
 
 ---
@@ -261,14 +261,14 @@ To submit a lab, follow the instructions in the assignment to upload your
 notebook to Gradescope, which will run automated tests and assign your score.
 You should verify that all of your test cases pass on Gradescope **before the
 deadline**. Lab assignments will usually be due on Fridays at 11:59PM,
-though you should refer to the [homepage of this website](..) for the most up-to-date schedule.
+though you should refer to the [homepage of this website](..){:target="_blank"} for the most up-to-date schedule.
 Note that the due date of a lab will often correspond to the day of the last lecture that is covered
 on it. We will
 release lab assignments roughly a week before they're due. **Your lowest lab score
 is dropped from your grade calculation at the end of the quarter.**
 
 Labs must be completed and submitted individually, but we encourage you to
-discuss high-level approaches with others. See the [Academic Integrity Policies](#-academic-integrity-policies) section
+discuss high-level approaches with others. See the [Academic Integrity Policies](#-academic-integrity-policies){:target="_blank"} section
 for more details.
 
 {: .warning }
@@ -300,14 +300,14 @@ hidden correctness tests that determine your score.
 
 To submit a homework, follow the instructions in the assignment to upload your
 notebook to Gradescope. Homeworks will usually be due on Tuesdays at
-11:59PM, though you should refer to the [homepage of this website](..) for the most up-to-date schedule.
+11:59PM, though you should refer to the [homepage of this website](..){:target="_blank"} for the most up-to-date schedule.
 We will release homework assignments roughly a week before they're
 due. **Your lowest homework score
 is dropped from your grade calculation at the end of the quarter.**
 
 Like labs, homeworks must be completed and submitted individually, but we
 encourage you to discuss high-level approaches with others. See the
-[Academic Integrity Policies](#-academic-integrity-policies) section for more
+[Academic Integrity Policies](#-academic-integrity-policies){:target="_blank"} section for more
 details.
 
 ### Projects
@@ -325,7 +325,7 @@ and the hidden correctness tests have been run.
 
 **Unlike labs and homeworks, you may work with a partner on projects.** Your
 partner can be anyone else in any section of the course. If you choose to
-work with a partner, start by reading these [project partner guidelines](../project-partners).
+work with a partner, start by reading these [project partner guidelines](../project-partners){:target="_blank"}.
 If working with a partner, only one of you should submit the assignment, and you'll be able to tag your partner in your Gradescope submission.
 
 ### Deadlines and Slip Days
@@ -386,7 +386,7 @@ both you and your partner will have to use slip days. For example, if you submit
 
 It is your responsibility to ensure that your work is submitted correctly to
 Gradescope as a `.ipynb` file, and that the Gradescope autograder can grade your work. Watch 20:05 and onwards of [this
-video](https://youtu.be/Hq8VaNirDRQ?t=1206) to see two ways of downloading
+video](https://youtu.be/Hq8VaNirDRQ?t=1206){:target="_blank"} to see two ways of downloading
 Jupyter notebooks as a `.ipynb` file.
 
 When submitting your work, there are two common errors to watch out for:
@@ -414,7 +414,7 @@ It is your responsibility to ensure that all assignments are submitted correctly
 
 ## 📝 Assessments
 
-We will assess your knowledge of course material frequently through quizzes and exams. Quizzes and exams will be administered on paper, without the use of computers or calculators. You'll have access to a large collection of [practice problems][practice] to help you prepare. You'll see some of these problems in discussion sections and during in-class exam reviews, but the more you practice, the better prepared you'll be for the assessments.
+We will assess your knowledge of course material frequently through quizzes and exams. Quizzes and exams will be administered on paper, without the use of computers or calculators. You'll have access to a large collection of [practice problems][practice]{:target="_blank"} to help you prepare. You'll see some of these problems in discussion sections and during in-class exam reviews, but the more you practice, the better prepared you'll be for the assessments.
 
 Exams and quizzes are designed to test your understanding of course material, therefore you must use methods of the course to earn credit. Solutions that are correct but outside of the scope of the course will not earn credit.
 
@@ -427,13 +427,13 @@ This class has one Midterm Exam and one Final Exam:
 
 Exams are cumulative, though the Final Exam will emphasize material after the Midterm Exam. Both exams will be held **in-person and on-paper**. You'll be allowed to use one 8.5 by 11 inch page of double-sided handwritten notes, but no calculators, computers, or other resources.
 
-If you have a conflict with either exam, you should let us know right away via the [Welcome Survey][welcome] to see if accommodations can be made. Without express permission otherwise, students are required to take both exams at the scheduled times.
+If you have a conflict with either exam, you should let us know right away via the [Welcome Survey][welcome]{:target="_blank"} to see if accommodations can be made. Without express permission otherwise, students are required to take both exams at the scheduled times.
 
 ### Quizzes
 
 Quizzes are designed to help you get more practice solving problems on-paper without a computer in front of you, as you'll need to do on exams. Like exams, quizzes are in-person and on-paper. You'll be allowed to use one 8.5 by 11 inch page of double-sided handwritten notes, but no calculators, computers, or other resources. Quiz questions are meant to be more straightforward than exam questions, but they will help you build the skills you need to perform well on exams, as well as help you identify any areas you need more practice in before the exam.
 
-There are four quizzes throughout the quarter, administered during your [assigned quiz session](#-quiz-sessions) on the following dates:
+There are four quizzes throughout the quarter, administered during your [assigned quiz session](#-quiz-sessions){:target="_blank"} on the following dates:
 
 - Quiz 1: Wednesday, January 20th (Week 3)
 - Quiz 2: Wednesday, February 3rd (Week 5)
@@ -531,7 +531,7 @@ to learn what you need to know to really do well in the course. Act with
 integrity, and don't cheat.
 
 If you do cheat, we will enforce the [UCSD Policy on Integrity of
-Scholarship](https://senate.ucsd.edu/Operating-Procedures/Senate-Manual/Appendices/2).
+Scholarship](https://senate.ucsd.edu/Operating-Procedures/Senate-Manual/Appendices/2){:target="_blank"}.
 This means you will likely fail the course and the Dean of your college will
 put you on probation or suspend or dismiss you from UCSD. Students agree that
 by taking this course, their assignments will be submitted to third party
@@ -604,7 +604,7 @@ Here are some suggestions for completing your work:
 
 ### Use of Generative Artificial Intelligence
 
-Generative Artificial Intelligence (GenAI) describes tools, such as [ChatGPT](https://chat.openai.com) and GitHub Copilot, that are trained to generate responses to user-defined prompts, or questions. The existence of such tools is a major milestone in machine learning, and an impressive application of data science in the real world.
+Generative Artificial Intelligence (GenAI) describes tools, such as [ChatGPT](https://chat.openai.com){:target="_blank"} and GitHub Copilot, that are trained to generate responses to user-defined prompts, or questions. The existence of such tools is a major milestone in machine learning, and an impressive application of data science in the real world.
 
 Our course policy on the use of GenAI tools for coursework is simple: you may use these tools to build an understanding of course material and to assist you on assignments, keeping in mind that no tool is a substitute for a strong understanding of course concepts.
 
@@ -647,7 +647,7 @@ If your assignment submission includes any content generated by an AI tool, it s
 
 ### Accommodations
 
-From the [Office for Students with Disabilities (OSD)](https://osd.ucsd.edu):
+From the [Office for Students with Disabilities (OSD)](https://osd.ucsd.edu){:target="_blank"}:
 
 > _OSD works with students with documented disabilities to review documentation
 > and determine reasonable accommodations. Disabilities can occur in these
@@ -660,7 +660,7 @@ From the [Office for Students with Disabilities (OSD)](https://osd.ucsd.edu):
 If you already have accommodations via OSD, make sure that we receive your
 Authorization for Accommodation (AFA) letter at the start of the quarter so
 that we can make arrangements for accommodations. The Data Science OSD Liaison
-can be reached at [dscstudent@ucsd.edu](mailto:dscstudent@ucsd.edu).
+can be reached at [dscstudent@ucsd.edu](mailto:dscstudent@ucsd.edu){:target="_blank"}.
 
 ### Diversity and Inclusion
 
@@ -671,16 +671,16 @@ and can thrive. If you have any suggestions as to how we could create a more
 inclusive setting, please let us know. We also expect that you, as a student in
 this course, will honor and respect your classmates, abiding by the [UCSD
 Principles of
-Community](https://www.google.com/url?q=https%3A%2F%2Fucsd.edu%2Fabout%2Fprinciples.html&sa=D&sntz=1&usg=AFQjCNE1YPiUyffLg0kI10zLtUQl6iCDmQ).
+Community](https://www.google.com/url?q=https%3A%2F%2Fucsd.edu%2Fabout%2Fprinciples.html&sa=D&sntz=1&usg=AFQjCNE1YPiUyffLg0kI10zLtUQl6iCDmQ){:target="_blank"}.
 Please understand that others’ backgrounds, perspectives and experiences may be
 different than your own, and help us to build an environment where everyone is
 respected and feels comfortable.
 
 ### Satisfactory Academic Progress for Financial Aid
 
-Satisfactory Academic Progress (SAP) refers to the academic standards students must maintain to remain eligible for federal, state, and institutional financial aid. If you are receiving financial aid, please ensure you review the [SAP requirements and the appeals process](https://fas.ucsd.edu/forms-and-resources/sap/index.html).
+Satisfactory Academic Progress (SAP) refers to the academic standards students must maintain to remain eligible for federal, state, and institutional financial aid. If you are receiving financial aid, please ensure you review the [SAP requirements and the appeals process](https://fas.ucsd.edu/forms-and-resources/sap/index.html){:target="_blank"}.
 
-We will not use a #FinAid survey, but we will certify academic activity for any student who submits any assignment, including the [Welcome Survey][welcome].
+We will not use a #FinAid survey, but we will certify academic activity for any student who submits any assignment, including the [Welcome Survey][welcome]{:target="_blank"}.
 
 ---
 
@@ -694,14 +694,14 @@ Sorry, but instructors are not able to book students in classes. There is nothin
 
 Waitlisted to students may attend lecture and discussion, space-permitting, and can also watch podcast recordings. You can (and should) still submit assignments if you are on the waitlist. If you get off the waitlist and are able to join the class, you will not get any extensions on past-due assignments.
 
-Waitlisted students should have access to DataHub to work on assignments. You may need to add yourself to some course tools; see the [Getting Started](#-getting-started) section of the syllabus. If you need access to Gradescope, make a private post on Campuswire with your name, Triton Student Number, and email address.
+Waitlisted students should have access to DataHub to work on assignments. You may need to add yourself to some course tools; see the [Getting Started](#-getting-started){:target="_blank"} section of the syllabus. If you need access to Gradescope, make a private post on Campuswire with your name, Triton Student Number, and email address.
 
 **What are my chances of getting off the waitlist?**
 
 The instructional staff is not equipped to answer this question. Many questions
 about enrollment are [answered
-here](https://datascience.ucsd.edu/current-students/enrolling-in-classes/). Please direct
-your questions about booking to [DSC Advising](https://datascience.ucsd.edu/current-students/academic-advising/), who you can contact through the
+here](https://datascience.ucsd.edu/current-students/enrolling-in-classes/){:target="_blank"}. Please direct
+your questions about booking to [DSC Advising](https://datascience.ucsd.edu/current-students/academic-advising/){:target="_blank"}, who you can contact through the
 Virtual Advising Center, or stop by for drop-in advising hours. In short, seats in
 the class open up when students drop the class, which can be hard to predict.
 
@@ -710,5 +710,5 @@ this mean I am off the waitlist?**
 
 No. Students on the waitlist were added to all course tools, so they can
 complete assignments while they are on the waitlist. Check your booking record on 
-[TSS](https://tss.ucsd.edu/fiori) if you are not sure of your enrollment
+[TSS](https://tss.ucsd.edu/fiori){:target="_blank"} if you are not sure of your enrollment
 status.
