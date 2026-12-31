@@ -67,7 +67,7 @@ The contents of this course come from UC Berkeley's Data 8 course, created by An
 
 This quarter there is just one lecture section:
 
-- Lecture 001-000: MWF 9-9:50AM in [WLH 2001][wlh].
+- Lecture 001-000: MWF 9-9:50AM in [WLH 2001][wlh]{:target="_blank"}.
 
 Lecture is meant to introduce you to the main concepts of the course. In-person attendance is never required, but is strongly encouraged when possible, as you’ll get the opportunity to ask questions, answer ungraded concept-check polls, and participate in discussion. Attending lecture regularly is the best way to learn the material and succeed in the course.
 
