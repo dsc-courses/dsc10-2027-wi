@@ -98,13 +98,13 @@ Laboratory sections will start in Week 2 on Friday, January 15th.
 
 They will be focused on quiz and exam preparation. Working in groups with 2 to 4 members, students will solve problems from past DSC 10 quizzes and exams and be able to get help from course staff. Attending discussion and working through practice problems gives you direct experience with the types of questions you will see on quizzes and exams, which are typically the hardest parts of the course.
 
-**Discussion sections will not be podcasted.** The purpose of discussion is to give you hands-on problem-solving experience, so you really need to attend and participate to reap the benefits.
+**Laboratory sections will not be podcasted.** The purpose of the laboratory section is to give you hands-on problem-solving experience, so you really need to attend and participate to reap the benefits.
 
-Discussion attendance counts towards your participation grade. In order to get credit, you must:
+Laboratory section attendance counts towards your participation grade. In order to get credit, you must:
 
-- Attend the discussion section in which you are officially enrolled
-- Check in with your designated tutor
-- Submit a copy of your group's work to Gradescope by Tuesday at 11:59PM
+- Attend any one of the three laboratory sections that day
+- Check in with a tutor for attendance
+- Get into a group of 2-4 students, and submit a copy of your group's work to Gradescope by that night at 11:59PM
 
 You must work in a group of size 2-4, and only one member of your group should submit the work, indicating the names of all group members when prompted. We will not grade you on the correctness of your answers; you will get full credit if you attempted the problems and showed your work.
 
