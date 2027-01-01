@@ -33,7 +33,7 @@ urls:
   practice: &practice 'https://practice.dsc10.com/'
   cc: &cc 'http://cc.dsc10.com/'
   podcasts: &podcasts 'https://podcast.ucsd.edu/'
-  syllabuscheck: &syllabuscheck 'https://forms.gle/oaV9bUWsafJ6RRMJ8'
+  syllabuscheck: &syllabuscheck 'https://forms.gle/YbqtMivtTPJGJ3rM8'
   welcome: &welcome 'https://forms.gle/zfvUoVpMxXA7xoZq7'
   github: &github 'https://github.com/dsc-courses/dsc10-2027-wi'
   pretest: &pretest 'https://practice.dsc10.com/pretest/'

@@ -96,7 +96,7 @@ There are three laboratory sections:
 
 Laboratory sections will start in Week 2 on Friday, January 15th.
 
-They will be focused on quiz and exam preparation. Working in groups with 2 to 4 members, students will solve problems from past DSC 10 quizzes and exams and be able to get help from course staff. Attending discussion and working through practice problems gives you direct experience with the types of questions you will see on quizzes and exams, which are typically the hardest parts of the course.
+They will be focused on quiz and exam preparation. Working in groups with 2 to 4 members, students will solve problems from past DSC 10 quizzes and exams and be able to get help from course staff. Attending the laboratory section and working through practice problems gives you direct experience with the types of questions you will see on quizzes and exams, which are typically the hardest parts of the course.
 
 **Laboratory sections will not be podcasted.** The purpose of the laboratory section is to give you hands-on problem-solving experience, so you really need to attend and participate to reap the benefits.
 
@@ -104,9 +104,9 @@ Laboratory section attendance counts towards your participation grade. In order 
 
 - Attend any one of the three laboratory sections that day
 - Check in with a tutor for attendance
-- Get into a group of 2-4 students, and submit a copy of your group's work to Gradescope by that night at 11:59PM
+- Get into a group of 2-4 students, and submit a copy of your group's work to Gradescope by that night at 11:59PM. Each group member must be sure to put their name on the group work. 
 
-You must work in a group of size 2-4, and only one member of your group should submit the work, indicating the names of all group members when prompted. We will not grade you on the correctness of your answers; you will get full credit if you attempted the problems and showed your work.
+You must work in a group of size 2-4, and only one member of your group should submit the work. The names of each group member should be on the work itself, and the names of all group members should be indicated when prompted in Gradescope. We will not grade you on the correctness of your answers; you will get full credit if you attempted the problems and showed your work.
 
 
 ### Office Hours
