@@ -1,12 +1,12 @@
 ---
-name: Raymond Williams
-role: Tutor
+name: Ray Williams
+role: TA
 pronouns: he/him
 email: 
 photo: assets/staff-images/williams-raymond.jpg
-description: 3rd year, Data Science, Revelle
+description: 1st year MS Student, Computer Science
 hometown: Clovis, CA
-askabout: Clothes, movies, TV shows, dogs
-foodemoji: 🍲 
-food: Tasty Pot, Pho Cow Cali Express, Shabu-Works
+askabout: Cars, Clothes, Movies/Shows, Doodles!
+foodemoji: 🍝 
+food: Catania, Square Pizza Co., The Fire Spot
 ---
