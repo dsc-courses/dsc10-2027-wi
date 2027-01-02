@@ -2,52 +2,47 @@
 title: Week 7 – Central Limit Theorem
 weekNumber: 7
 days:
-  - date: 2026-11-9
+  - date: 2027-2-15
     events:
-      - name: LEC 19
+      - markdown_content: <b>No Lecture (Presidents Day)</b>
+  - date: 2027-2-16
+    events:
+      - name: HW 4
+        type: hw
+        title: Simulation, Sampling, & Bootstrapping
+        url:
+  - date: 2027-2-17
+    events:
+      - name: LEC 16
         type: lecture
-        title: Hypothesis Testing
+        title: Standardization and the Normal Distribution
         url:
         html:
         podcast:
         readings:
-          - name: CIT 11.3
-            url: https://inferentialthinking.com/chapters/11/3/Decisions_and_Uncertainty.html
-        keywords: null and alternative hypotheses, test statistic, fair or unfair coin
+          - name: CIT 14.2-14.3
+            url: https://inferentialthinking.com/chapters/14/2/Variability.html
+        keywords: Chebyshev, standard units, normal distribution, CDF, inflection points
+  - date: 2027-2-19
+    events:
+      - name: LEC 17
+        type: lecture
+        title: The Central Limit Theorem
+        url:
+        html:
+        podcast:
+        readings:
+          - name: CIT 14.4-14.5
+            url: https://inferentialthinking.com/chapters/14/4/Central_Limit_Theorem.html
+        keywords: distribution of the sample mean, square root law, CLT-based CIs
       - name: DISC 7
         type: disc
-        title: Standardization and the Normal Distribution
+        title: Practice Problems
         url:
-  - date: 2026-11-10
-    events:
       - name: LAB 5
         type: lab
         title: Variability and the Normal Distribution
         url:
-  - date: 2026-11-11
+  - date: 2027-2-20
     events:
-      - markdown_content: <b>No Lecture (Veteran's Day 🇺🇸)</b>
-  - date: 2026-11-12
-    events:
-      - name: HW 5
-        type: hw
-        title: The Normal Distribution and the Central Limit Theorem
-        url:
-  - date: 2026-11-13
-    events:
-      - name: LEC 20
-        type: lecture
-        title: Hypothesis Testing and Total Variation Distance
-        url:
-        html:
-        podcast:
-        readings:
-          - name: CIT 11.2
-            url: https://inferentialthinking.com/chapters/11/2/Multiple_Categories.html
-          - name: 11.4
-            url: https://inferentialthinking.com/chapters/11/4/Error_Probabilities.html
-        keywords: fair or unfair coin, p-value, midterm exam scores, Alameda County jury, TVD
-      - name: POD
-        type: quiz
-        title: Pod Meeting
 ---

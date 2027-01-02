@@ -1,8 +1,43 @@
 ---
-title: Week 4 – Probability and Simulation
+title: Week 4 – DataFrames, Control Flow, and Probability
 weekNumber: 4
 days:
-  - date: 2026-10-19
+  - date: 2027-1-25
+    events:
+      - name: LEC 9
+        type: lecture
+        title: Grouping on Multiple Columns, Merging
+        url:
+        html:
+        podcast:
+        readings:
+          - name: BPD 11
+            url: https://notes.dsc10.com/02-data_sets/groupby.html
+          - name: 13
+            url: https://notes.dsc10.com/02-data_sets/merging.html
+        keywords: .groupby([col_1, col_2, …]), subgroups, MultiIndex, .merge, number of rows
+  - date: 2027-1-26
+    events:
+      - name: HW 2
+        type: hw
+        title: DataFrames, Data Visualization, and Functions
+        url:
+  - date: 2027-1-27
+    events:
+      - name: LEC 10
+        type: lecture
+        title: Conditional Statements and Iteration
+        url:
+        html:
+        podcast:
+        readings:
+          - name: CIT 9.0-9.2
+            url: https://inferentialthinking.com/chapters/09/Randomness.html
+        keywords: in, not, and, or, if, else, elif, for-loops, np.append, accumulator pattern
+      - name: QUIZ 2
+        type: quiz
+        title: Quiz 2 covers Lectures 6-8
+  - date: 2027-1-29
     events:
       - name: LEC 11
         type: lecture
@@ -16,45 +51,12 @@ days:
         keywords: event, conditional prob., multiplication and addition rules, independence
       - name: DISC 4
         type: disc
-        title: Functions, DataFrames, and Control Flow
+        title: Practice Problems
         url:
-  - date: 2026-10-20
-    events:
       - name: LAB 3
         type: lab
         title: DataFrames, Control Flow, and Probability
         url:
-  - date: 2026-10-21
+  - date: 2027-1-30
     events:
-      - name: LEC 12
-        type: lecture
-        title: Simulation
-        url:
-        html:
-        podcast:
-        readings:
-          - name: CIT 9.3-9.4
-            url: https://inferentialthinking.com/chapters/09/3/Simulation.html
-        keywords: np.random.choice, replacement, np.count_nonzero, coin flipping, Monty Hall
-  - date: 2026-10-22
-    events:
-      - name: HW 3
-        type: hw
-        title: DataFrames, Control Flow, and Probability
-        url:
-  - date: 2026-10-23
-    events:
-      - name: LEC 13
-        type: lecture
-        title: Distributions and Sampling
-        url:
-        html:
-        podcast:
-        readings:
-          - name: CIT 10.0-10.4
-            url: https://inferentialthinking.com/chapters/10/Sampling_and_Empirical_Distributions.html
-        keywords: probability vs. empirical distribution, SRS, .sample, parameter, statistic
-      - name: POD
-        type: quiz
-        title: Pod Meeting
 ---

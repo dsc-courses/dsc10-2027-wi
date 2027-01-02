@@ -2,7 +2,21 @@
 title: Week 1 – Python Basics
 weekNumber: 1
 days:
-  - date: 2026-9-28
+  - date: 2027-1-4
+    events:
+      - name: LEC 1
+        type: lecture
+        title: Introduction
+        url:
+        html:
+        podcast:
+        readings:
+          - name: CIT 1.0
+            url: https://inferentialthinking.com/chapters/01/what-is-data-science.html
+          - name: BPD 1-3
+            url: https://notes.dsc10.com/01-getting_started/tools.html
+        keywords: course logistics, syllabus, Little Women demo, Jupyter notebooks, expressions
+  - date: 2027-1-6
     events:
       - name: LEC 2
         type: lecture
@@ -11,28 +25,22 @@ days:
         html:
         podcast:
         readings:
-          - name: BPD 1-6
-            url: https://notes.dsc10.com/01-getting_started/tools.html
-        keywords: Jupyter notebooks, expressions, variables, assignment, functions, int, float
+          - name: BPD 3-5
+            url: https://notes.dsc10.com/01-getting_started/expressions.html
+        keywords: variables, assignment, functions, import, methods, int, float, string
       - name: DISC 1
         type: disc
         title: Getting Started with Jupyter Notebooks
-        url:
-  - date: 2026-9-29
-    events:
+        url: 
       - name: SUR
         type: survey
         title: Welcome Survey
-        url: https://forms.gle/LNYYFFY4N5M2PEep6
-      - name: SYL
-        type: survey
-        title: Syllabus Check
-        url: https://forms.gle/oaV9bUWsafJ6RRMJ8
-  - date: 2026-9-30
+        url: https://forms.gle/JiQBHPdMV6WUGWDs8
+  - date: 2027-1-8
     events:
       - name: LEC 3
         type: lecture
-        title: Strings and Arrays
+        title: Lists and Arrays
         url:
         html:
         podcast:
@@ -41,30 +49,9 @@ days:
             url: https://notes.dsc10.com/02-data_sets/arrays.html
           - name: CIT 14.1
             url: https://inferentialthinking.com/chapters/14/1/Properties_of_the_Mean.html
-        keywords: string methods, mean, median, lists, arrays, array arithmetic
-  - date: 2026-10-1
-    events:
+        keywords: mean, median, lists, arrays, array arithmetic, array methods, np.arange
       - name: LAB 0
         type: lab
         title: Expressions and Data Types
         url:
-      - name: PRE
-        type: survey
-        title: Pretest
-        url: https://practice.dsc10.com/pretest/
-  - date: 2026-10-2
-    events:
-      - name: LEC 4
-        type: lecture
-        title: Arrays and DataFrames
-        url:
-        html:
-        podcast:
-        readings:
-          - name: BPD 9
-            url: https://notes.dsc10.com/02-data_sets/accessing.html
-        keywords: array methods, np.arange, .read_csv, .get, .assign, .sort_values, .iloc, .loc, index
-      - name: POD
-        type: quiz
-        title: Pod Meeting
 ---

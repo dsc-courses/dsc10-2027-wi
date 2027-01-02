@@ -1,8 +1,32 @@
 ---
-title: Week 3 – Functions and Control Flow
+title: Week 3 – Histograms and Functions
 weekNumber: 3
 days:
-  - date: 2026-10-12
+  - date: 2027-1-18
+    events:
+      - markdown_content: <b>No Lecture (Martin Luther King Jr. Day)</b>
+  - date: 2027-1-19
+    events:
+      - name: HW 1
+        type: hw
+        title: Basic Python, Arrays, and DataFrames
+        url:
+  - date: 2027-1-20
+    events:
+      - name: LEC 7
+        type: lecture
+        title: Distributions and Histograms
+        url:
+        html:
+        podcast:
+        readings:
+          - name: CIT 7.2-7.3
+            url: https://inferentialthinking.com/chapters/07/2/Visualizing_Numerical_Distributions.html
+        keywords: distributions, density histograms, binning, total area, overlaid plots
+      - name: QUIZ 1
+        type: quiz
+        title: Quiz 1 covers Lectures 1-5
+  - date: 2027-1-22
     events:
       - name: LEC 8
         type: lecture
@@ -18,47 +42,12 @@ days:
         keywords: functions, arguments, print vs. return, .apply, .reset_index
       - name: DISC 3
         type: disc
-        title: Querying, Grouping, and Plotting
+        title: Practice Problems
         url:
-  - date: 2026-10-13
-    events:
       - name: LAB 2
         type: lab
         title: Data Visualizations and Functions
         url:
-  - date: 2026-10-14
+  - date: 2027-1-23
     events:
-      - name: LEC 9
-        type: lecture
-        title: Grouping on Multiple Columns, Merging
-        url:
-        html:
-        podcast:
-        readings:
-          - name: BPD 11
-            url: https://notes.dsc10.com/02-data_sets/groupby.html
-          - name: 13
-            url: https://notes.dsc10.com/02-data_sets/merging.html
-        keywords: .groupby([col_1, col_2, …]), subgroups, MultiIndex, .merge, number of rows
-  - date: 2026-10-15
-    events:
-      - name: HW 2
-        type: hw
-        title: DataFrames, Data Visualization, and Functions
-        url:
-  - date: 2026-10-16
-    events:
-      - name: LEC 10
-        type: lecture
-        title: Conditional Statements and Iteration
-        url:
-        html:
-        podcast:
-        readings:
-          - name: CIT 9.0-9.2
-            url: https://inferentialthinking.com/chapters/09/Randomness.html
-        keywords: in, not, and, or, if, else, elif, for-loops, np.append, accumulator pattern
-      - name: QUIZ 2
-        type: quiz
-        title: Quiz 2 covers Lectures 6-9
 ---

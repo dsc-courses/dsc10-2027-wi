@@ -2,7 +2,19 @@
 title: Week 2 – DataFrames and Visualization
 weekNumber: 2
 days:
-  - date: 2026-10-5
+  - date: 2027-1-11
+    events:
+      - name: LEC 4
+        type: lecture
+        title: DataFrames
+        url:
+        html:
+        podcast:
+        readings:
+          - name: BPD 9
+            url: https://notes.dsc10.com/02-data_sets/accessing.html
+        keywords: read_csv, .get, .assign, .sort_values, .iloc, .loc, .set_index, US states
+  - date: 2027-1-13
     events:
       - name: LEC 5
         type: lecture
@@ -13,48 +25,27 @@ days:
         readings:
           - name: BPD 10-11
             url: https://notes.dsc10.com/02-data_sets/querying.html
-        keywords: .set_index, Booleans, querying, .shape, &, |, .take, .groupby, aggregation
-      - name: DISC 2
-        type: disc
-        title: Arrays and DataFrames
-        url:
-  - date: 2026-10-6
-    events:
-      - name: LAB 1
-        type: lab
-        title: Arrays and DataFrames
-        url:
-  - date: 2026-10-7
+        keywords: Booleans, querying, .shape, &, |, .take, .groupby, aggregation, .drop
+  - date: 2027-1-15
     events:
       - name: LEC 6
         type: lecture
-        title: Grouping and Data Visualization
+        title: Data Visualization
         url:
         html:
         podcast:
         readings:
           - name: CIT 7.0-7.1
             url: https://inferentialthinking.com/chapters/07/Visualization.html
-        keywords: .groupby, numerical vs. categorical, scatter plot, line plot, bar chart
-  - date: 2026-10-8
-    events:
-      - name: HW 1
-        type: hw
-        title: Basic Python, Arrays, and DataFrames
+        keywords: numerical vs. categorical, scatter plot, line plot, bar chart, exoplanets
+      - name: DISC 2
+        type: disc
+        title: Practice Problems
         url:
-  - date: 2026-10-9
-    events:
-      - name: LEC 7
-        type: lecture
-        title: Distributions and Histograms
+      - name: LAB 1
+        type: lab
+        title: Arrays and DataFrames
         url:
-        html:
-        podcast:
-        readings:
-          - name: CIT 7.2-7.3
-            url: https://inferentialthinking.com/chapters/07/2/Visualizing_Numerical_Distributions.html
-        keywords: distributions, density histograms, binning, total area, overlaid plots
-      - name: QUIZ 1
-        type: quiz
-        title: Quiz 1 covers Lectures 1-5
+  - date: 2027-1-16
+    events:
 ---

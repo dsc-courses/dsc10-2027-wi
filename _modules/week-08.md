@@ -2,59 +2,63 @@
 title: Week 8 – Hypothesis and Permutation Testing
 weekNumber: 8
 days:
-  - date: 2026-11-16
+  - date: 2027-2-22
     events:
-      - name: LEC 21
+      - name: LEC 18
         type: lecture
-        title: TVD, Hypothesis Testing, and Permutation Testing
+        title: Choosing Sample Sizes, Statistical Models
         url:
         html:
         podcast:
         readings:
-          - name: CIT 12.0-12.1
-            url: https://inferentialthinking.com/chapters/12/Comparing_Two_Samples.html
-        keywords: confidence intervals for hypothesis testing, body temperature, smoking/babies
+          - name: CIT 14.6
+            url: https://inferentialthinking.com/chapters/14/6/Choosing_a_Sample_Size.html
+          - name: 11.1
+            url: https://inferentialthinking.com/chapters/11/1/Assessing_a_Model.html
+        keywords: standard deviation of 0s and 1s, np.random.multinomial, Robert Swain jury
+  - date: 2027-2-23
+    events:
+      - name: HW 5
+        type: hw
+        title: The Normal Distribution and the Central Limit Theorem
+        url:
+  - date: 2027-2-24
+    events:
+      - name: LEC 19
+        type: lecture
+        title: Hypothesis Testing
+        url:
+        html:
+        podcast:
+        readings:
+          - name: CIT 11.3
+            url: https://inferentialthinking.com/chapters/11/3/Decisions_and_Uncertainty.html
+        keywords: null and alternative hypotheses, test statistic, fair or unfair coin
+      - name: QUIZ 3
+        type: quiz
+        title: Quiz 3 covers Lectures 13-17
+  - date: 2027-2-26
+    events:
+      - name: LEC 20
+        type: lecture
+        title: Hypothesis Testing and Total Variation Distance
+        url:
+        html:
+        podcast:
+        readings:
+          - name: CIT 11.2
+            url: https://inferentialthinking.com/chapters/11/2/Multiple_Categories.html
+          - name: 11.4
+            url: https://inferentialthinking.com/chapters/11/4/Error_Probabilities.html
+        keywords: fair or unfair coin, p-value, midterm exam scores, Alameda County jury, TVD
       - name: DISC 8
         type: disc
-        title: The Central Limit Theorem and Hypothesis Testing
+        title: Practice Problems
         url:
-  - date: 2026-11-17
-    events:
       - name: LAB 6
         type: lab
         title: Hypothesis Testing
         url:
-  - date: 2026-11-18
+  - date: 2027-2-27
     events:
-      - name: LEC 22
-        type: lecture
-        title: Permutation Testing
-        url:
-        html:
-        podcast:
-        readings:
-          - name: CIT 12.3
-            url: https://inferentialthinking.com/chapters/12/3/Deflategate.html
-        keywords: smoking/babies, np.random.permutation, shuffling, Deflategate
-  - date: 2026-11-19
-    events:
-      - name: HW 6
-        type: hw
-        title: Hypothesis Testing and Permutation Testing
-        url:
-  - date: 2026-11-20
-    events:
-      - name: LEC 23
-        type: lecture
-        title: Correlation
-        url:
-        html:
-        podcast:
-        readings:
-          - name: CIT 15.0-15.2
-            url: https://inferentialthinking.com/chapters/15/Prediction.html
-        keywords: association, correlation coefficient (r), predicting heights, regression line (su)
-      - name: QUIZ 4
-        type: quiz
-        title: Quiz 4 covers Lectures 17-21
 ---
