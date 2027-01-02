@@ -8,5 +8,5 @@ description: 3rd year, Data Science & Public Health, Revelle
 hometown: Temecula, CA
 askabout: Books, art, journaling, piano
 foodemoji: 🍳
-food: Ike's, Somisomi, Charminar
+food: Somisomi, CAVA, heytea, Hyderabad Cafe
 ---
